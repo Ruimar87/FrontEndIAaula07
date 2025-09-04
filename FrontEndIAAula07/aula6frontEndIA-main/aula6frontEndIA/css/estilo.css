@@ -1,0 +1,212 @@
+#container {
+   width: 95%; /*largura da div*/
+   max-width: 980px; /*largura máxima da div*/
+   height: auto;
+   margin: 0 auto; /*centraliza a div na tela*/
+   
+}
+
+header#topo{
+    width: 100%;
+    height: 84px;
+    background-color: #623c0d;  
+}
+
+figure#logo{
+    width: 204px;
+    height: 84px;
+    margin: 20px auto; /
+}
+
+#banner img{
+    width: 980px;
+    height: 300px;
+    margin: 20px auto;
+   
+}
+
+figcaption{
+    text-align: center; /*centraliza o texto*/
+    font-size: 14px; /*tamanho da fonte*/
+    color: #555; /*cor da fonte*/
+    margin-top: 5px; /*espaçamento entre a imagem e o texto*/
+}
+
+nav#menu{
+    width: 100%;
+    height: 40px;
+    background-color:  #623c0d;
+    float: left; /*alinha o menu ao lado do logo*/
+    text-align: center; 
+    line-height: 40px; /*alinha o texto verticalmente*/
+    border-radius: 5px;
+    font-weight: bold; /*deixa o texto em negrito*/
+    font-size: 20px;
+  
+}
+
+nav#menu a{
+    color: white;
+    margin: 0 20px; /*espaçamento entre os links*/
+    text-decoration: none; /*tira o sublinhado do link*/
+
+}
+
+nav#menu a:last-child{
+   border-bottom: none; /*remove a borda do último link*/
+}
+
+nav#menu a:hover{
+    color: #ff9900; /*cor do link quando o mouse passar por cima*/
+    text-decoration: underline; /*sublinhado do link quando o mouse passar por cima*/
+}
+
+div#anunciotablet{
+    float: left;
+    width: 100%;
+    height: 90px;
+    background-color: #13788a; ; 
+    color: #fff;
+    margin: 20px 0; /*espaçamento entre o menu e o anúncio*/
+    text-align: center; 
+    line-height: 90px; /*alinha o texto verticalmente*/
+    border-radius: 5px;
+    font-size: 40px;
+    display: none; /*oculta o anúncio por padrão*/
+}
+
+article#conteudo{
+    width: 60%;
+    height: auto;
+    float: left; /*alinha o conteúdo ao lado do menu*/
+    text-align: justify; /*justifica o texto*/
+    margin-bottom: 20px;
+    box-sizing: border-box; /*inclui o padding e a borda na largura total do conteúdo*/
+    margin-top: 20px; /*espaçamento entre o conteúdo e o formulário*/
+}
+
+aside#lateral{
+    width: 35%;
+    height: auto;
+    float: right; /*alinha a lateral ao lado do conteúdo*/
+    text-align: justify; /*justifica o texto*/
+}
+
+footer#rodape{
+    width: 100%;
+    height: 60px;
+    background-color: #623c0d; 
+    color: white;
+    text-align: center; 
+    line-height: 60px; /*alinha o texto verticalmente*/
+    clear: both; /*limpa os floats*/
+    margin-top: 20px; /*espaçamento entre o conteúdo e o rodapé*/
+    margin-bottom: 20px; /*espaçamento entre o rodapé e a borda inferior da página*/
+}
+
+article#conteudo1{
+    width: 100%;
+    height: auto;
+    margin-top: 20px; /*espaçamento entre o conteúdo e o formulário*/
+    box-sizing: border-box; /*inclui o padding e a borda na largura total do conteúdo*/
+}
+
+article#conteudo1 form{
+    margin-top: 10px; /*espaçamento entre o título e o formulário*/
+    input[type="text"], textarea{
+        width: 100%; /*largura dos campos do formulário*/
+        height: 30px;
+        font-size: 10px;
+        padding: 10px; /*espaçamento interno dos campos do formulário*/
+        margin-bottom: 10px; /*espaçamento entre os campos do formulário*/
+        border: 1px solid #ccc; /*borda dos campos do formulário*/
+        border-radius: 5px; /*arredonda os cantos dos campos do formulário*/
+        box-sizing: border-box; /*inclui o padding e a borda na largura total dos campos do formulário*/
+       
+        
+    }
+    
+}
+
+input[type="submit"]{
+    background-color: white; 
+    color: #623c0d;;
+    border: none; /*remove a borda do botão*/
+    padding: 10px 20px; /*espaçamento interno do botão*/
+    border-radius: 5px; /*arredonda os cantos do botão*/
+    font-size: 16px;
+    cursor: pointer; /*muda o cursor para indicar que é um botão*/
+}
+
+aside#mapa{
+    width: 100%;
+    height: auto;
+    margin-top: 20px; /*espaçamento entre o formulário e o mapa*/
+    box-sizing: border-box; /*inclui o padding e a borda na largura total do mapa*/
+    float: right;
+    text-align: center; /*centraliza o mapa*/
+    
+}
+
+#conteudo2{
+    display: flex;
+
+}
+
+@media screen {
+      @media (max-width: 768px) {
+         #anunciotablet{
+               display: block; /*exibe o anúncio quando a tela for menor que 768px*/
+               font-size: 20px; /*diminui o tamanho da fonte do anúncio*/
+               line-height: 45px; /*diminui a altura da linha do anúncio*/
+
+         }
+         article#conteudo{
+               width: 100%; /*altera a largura do conteúdo para 100%*/
+               float: none; /*remove o float do conteúdo*/
+               margin-bottom: 20px; /*espaçamento entre o conteúdo e o formulário*/
+               box-sizing: border-box; /*inclui o padding e a borda na largura total do conteúdo*/
+               margin-top: 20px; /*espaçamento entre o conteúdo e o formulário*/
+
+         }
+         aside#lateral{
+               width: 100%; /*altera a largura da lateral para 100%*/
+               float: none; /*remove o float da lateral*/
+               margin-top: 20px; /*espaçamento entre o conteúdo e o formulário*/
+               box-sizing: border-box; /*inclui o padding e a borda na largura total do conteúdo*/
+               margin-bottom: 20px; /*espaçamento entre o conteúdo e o formulário*/
+
+         }
+         #banner img{
+               width: 100%; /*altera a largura da imagem para 100%*/
+               height: auto; /*altera a altura da imagem para auto*/
+               margin: 0; /*remove o espaçamento entre a imagem e o texto*/
+               display: block; /*altera a exibição da imagem para block*/
+               box-sizing: border-box; /*inclui o padding e a borda na largura total da imagem*/
+               margin-top: 20px; /*espaçamento entre o conteúdo e o formulário*/
+               margin-bottom: 20px; /*espaçamento entre o conteúdo e o formulário*/       
+         }
+         #aside#mapa{
+               width: 100%; /*altera a largura do mapa para 100%*/
+               float: none; /*remove o float do mapa*/
+               margin-top: 20px; /*espaçamento entre o conteúdo e o formulário*/
+               box-sizing: border-box; /*inclui o padding e a borda na largura total do conteúdo*/
+               margin-bottom: 20px; /*espaçamento entre o conteúdo e o formulário*/
+      }
+         #article#conteudo1 form{
+               width: 100%; /*altera a largura do conteúdo para 100%*/
+               float: none; /*remove o float do conteúdo*/
+               margin-bottom: 20px; /*espaçamento entre o conteúdo e o formulário*/
+               box-sizing: border-box; /*inclui o padding e a borda na largura total do conteúdo*/
+               margin-top: 20px; /*espaçamento entre o conteúdo e o formulário*/
+         }
+         #footer#rodape{
+               width: 100%; /*altera a largura do rodapé para 100%*/
+               float: none; /*remove o float do rodapé*/
+               margin-top: 20px; /*espaçamento entre o conteúdo e o formulário*/
+               box-sizing: border-box; /*inclui o padding e a borda na largura total do conteúdo*/
+               margin-bottom: 20px; /*espaçamento entre o conteúdo e o formulário*/
+         }
+}
+}
+
